@@ -1,12 +1,20 @@
 {
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/test/support",
+        "${workspaceFolder}/script.timers"
+    ],
     "python.testing.unittestArgs": [
         "-v",
         "-s",
         "./test",
+        "-t",
+        ".",
         "-p",
         "test_*.py"
     ],
+    "python.testing.cwd": "${workspaceFolder}",
     "python.testing.pytestEnabled": false,
     "python.testing.unittestEnabled": true,
-    "python.envFile" : "${workspaceFolder}/.env",
+    "python.testing.autoTestDiscoverOnSaveEnabled": true,
+    "python.envFile": "${workspaceFolder}/.env"
 }

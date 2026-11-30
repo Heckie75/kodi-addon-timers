@@ -39,6 +39,11 @@ The result is a powerful timer addon.
 <img src="script.timers/resources/assets/screenshot_09.png?raw=true">
 
 ## Changelog
+v4.1.4 (2026-11-30)
+- Fixed midnight-crossing single-day timers that could be rescheduled to the following day
+- Fixed unattended powerdown timers to proceed without a confirmation dialog
+- Added a settings hint for Kodi 21 and newer
+
 v4.1.3 (2025-06-01)
 - Added translations for Swedish (provided by yeager)
 - Fixed bug when setting sleep timer via context menu in epg without having epg item (missing data or gap in epg)
